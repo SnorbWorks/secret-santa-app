@@ -1,4 +1,4 @@
-# Secret Santa: Gift Exchange (iPhone)
+# Secret Santa Draw: Gift Swap (iPhone)
 
 A gift exchange app with no server: everything lives in iCloud (CloudKit).
 
