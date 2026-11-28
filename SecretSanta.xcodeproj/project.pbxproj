@@ -1,0 +1,520 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		17C427FB06633A51B4FB6601 /* DrawEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E47E9F48B8BA4E7BFB27256 /* DrawEngine.swift */; };
+		26C95826357A1EAEE3AA9805 /* InviteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DA396A0A67EFB19353C5EEF /* InviteView.swift */; };
+		26E45F64CF379749C17DA21C /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A3AE5941C23938910643ECF /* Models.swift */; };
+		304E00A5CEBA7F102B0AC515 /* WishListEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B866BA0ADD07097D06CE84DE /* WishListEditor.swift */; };
+		322954462E4715725650FC49 /* GroupActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF93234B59CBB2ED5EC1905 /* GroupActions.swift */; };
+		4BDDBDF23CE14A29E4868E42 /* SecretSantaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BC662113641DB5F13E58267 /* SecretSantaApp.swift */; };
+		4F541666AB363AD7790B2CCD /* DrawEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95C860D9A7B80A553380E890 /* DrawEngineTests.swift */; };
+		54338F2D40CDE2DB74B13879 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B15DB92F3F3DD0EF80DCFEBF /* Assets.xcassets */; };
+		7133EF28755C0D26EA0BDC2B /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12206770AD9559B0A386A620 /* HomeView.swift */; };
+		84795545E7EBC6DD48410219 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07961E958D10F2479FB97BBE /* Theme.swift */; };
+		935077DF35C2D4938927CCE3 /* GroupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EFD416F4203EE2C51C6CA3E /* GroupView.swift */; };
+		B28FB3765A096EB0A9031FD8 /* RecordMapping.swift in Sources */ = {isa = PBXBuildFile; fileRef = E14650F9E566F2F0320DE375 /* RecordMapping.swift */; };
+		B98E760AA93D57B2D973A83D /* OrganizerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E10E1BC3272C995C6F0C9B /* OrganizerView.swift */; };
+		C827C81279ED77BC982E8A99 /* MatchCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5CD4DE3FF5DAA40F088072C /* MatchCrypto.swift */; };
+		CF559479E0B98B3FCE71D63D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BF13E0D34AEC3B737579942B /* PrivacyInfo.xcprivacy */; };
+		E2B70ECEB135C5F55F4E1FF8 /* CloudSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A2C20F467B3D51346FBA8F5 /* CloudSync.swift */; };
+		E9AC12D27FD24C982302A3B5 /* JoinCodes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C009A214673952CBA7FDBB7 /* JoinCodes.swift */; };
+		EB26295AB8380B4EC0D65181 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 163E267B12273F6CDD303C93 /* Localizable.strings */; };
+		EE71F458C95009786192900C /* Notices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 447400608E8881D419F9E535 /* Notices.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C8FEC61ACDC6070979A9CAE7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A7001A68745E3173127B3245 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6771DCD97B0B71131F75F634;
+			remoteInfo = SecretSanta;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		07961E958D10F2479FB97BBE /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		12206770AD9559B0A386A620 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		16E10E1BC3272C995C6F0C9B /* OrganizerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrganizerView.swift; sourceTree = "<group>"; };
+		2BF93234B59CBB2ED5EC1905 /* GroupActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupActions.swift; sourceTree = "<group>"; };
+		2E47E9F48B8BA4E7BFB27256 /* DrawEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawEngine.swift; sourceTree = "<group>"; };
+		2EFD416F4203EE2C51C6CA3E /* GroupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroupView.swift; sourceTree = "<group>"; };
+		30CE3F24B5F8AA609A1A7D0D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3EDE733BEF1BEA825CD18EF4 /* SecretSanta.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SecretSanta.entitlements; sourceTree = "<group>"; };
+		447400608E8881D419F9E535 /* Notices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Notices.swift; sourceTree = "<group>"; };
+		49E28E6B065277FFE8B49233 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		4A2C20F467B3D51346FBA8F5 /* CloudSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CloudSync.swift; sourceTree = "<group>"; };
+		4A3AE5941C23938910643ECF /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		4CDAC6B27AD345708FC90D28 /* SecretSanta.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SecretSanta.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6BC662113641DB5F13E58267 /* SecretSantaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecretSantaApp.swift; sourceTree = "<group>"; };
+		6DA396A0A67EFB19353C5EEF /* InviteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InviteView.swift; sourceTree = "<group>"; };
+		7C009A214673952CBA7FDBB7 /* JoinCodes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JoinCodes.swift; sourceTree = "<group>"; };
+		95C860D9A7B80A553380E890 /* DrawEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrawEngineTests.swift; sourceTree = "<group>"; };
+		A5CD4DE3FF5DAA40F088072C /* MatchCrypto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchCrypto.swift; sourceTree = "<group>"; };
+		B15DB92F3F3DD0EF80DCFEBF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B866BA0ADD07097D06CE84DE /* WishListEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishListEditor.swift; sourceTree = "<group>"; };
+		BF13E0D34AEC3B737579942B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		D4AD3D821604BB6A3FDB1BE8 /* SecretSantaTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = SecretSantaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E14650F9E566F2F0320DE375 /* RecordMapping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordMapping.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2938B76ADE9D33B7B83119FB = {
+			isa = PBXGroup;
+			children = (
+				B210001F34061A9F7580DA9C /* App */,
+				794E3CD9C49CFCE322723576 /* Core */,
+				C84150A0C23B411188F6DD8E /* Features */,
+				32D39C06940FEFE3301AEE7B /* Tests */,
+				B6E77B565A4C4562A05F10A9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		32D39C06940FEFE3301AEE7B /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				95C860D9A7B80A553380E890 /* DrawEngineTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		794E3CD9C49CFCE322723576 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				4A2C20F467B3D51346FBA8F5 /* CloudSync.swift */,
+				2E47E9F48B8BA4E7BFB27256 /* DrawEngine.swift */,
+				2BF93234B59CBB2ED5EC1905 /* GroupActions.swift */,
+				7C009A214673952CBA7FDBB7 /* JoinCodes.swift */,
+				A5CD4DE3FF5DAA40F088072C /* MatchCrypto.swift */,
+				4A3AE5941C23938910643ECF /* Models.swift */,
+				447400608E8881D419F9E535 /* Notices.swift */,
+				E14650F9E566F2F0320DE375 /* RecordMapping.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		B210001F34061A9F7580DA9C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B15DB92F3F3DD0EF80DCFEBF /* Assets.xcassets */,
+				30CE3F24B5F8AA609A1A7D0D /* Info.plist */,
+				BF13E0D34AEC3B737579942B /* PrivacyInfo.xcprivacy */,
+				3EDE733BEF1BEA825CD18EF4 /* SecretSanta.entitlements */,
+				6BC662113641DB5F13E58267 /* SecretSantaApp.swift */,
+				163E267B12273F6CDD303C93 /* Localizable.strings */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		B6E77B565A4C4562A05F10A9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4CDAC6B27AD345708FC90D28 /* SecretSanta.app */,
+				D4AD3D821604BB6A3FDB1BE8 /* SecretSantaTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C84150A0C23B411188F6DD8E /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				2EFD416F4203EE2C51C6CA3E /* GroupView.swift */,
+				12206770AD9559B0A386A620 /* HomeView.swift */,
+				6DA396A0A67EFB19353C5EEF /* InviteView.swift */,
+				16E10E1BC3272C995C6F0C9B /* OrganizerView.swift */,
+				07961E958D10F2479FB97BBE /* Theme.swift */,
+				B866BA0ADD07097D06CE84DE /* WishListEditor.swift */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		07D609A5BE94C75E610D296A /* SecretSantaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6EACF09B1B2A0B9A4CA5CA22 /* Build configuration list for PBXNativeTarget "SecretSantaTests" */;
+			buildPhases = (
+				53D4711C9B7B977C319C3527 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F410385A5562ED15C47313BC /* PBXTargetDependency */,
+			);
+			name = SecretSantaTests;
+			packageProductDependencies = (
+			);
+			productName = SecretSantaTests;
+			productReference = D4AD3D821604BB6A3FDB1BE8 /* SecretSantaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6771DCD97B0B71131F75F634 /* SecretSanta */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 951DDAC6EA1039110F2EFAE1 /* Build configuration list for PBXNativeTarget "SecretSanta" */;
+			buildPhases = (
+				472EF70B07A19056BC2DDF6F /* Sources */,
+				6DF56EF8B059D5AD57EAC85D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SecretSanta;
+			packageProductDependencies = (
+			);
+			productName = SecretSanta;
+			productReference = 4CDAC6B27AD345708FC90D28 /* SecretSanta.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A7001A68745E3173127B3245 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					07D609A5BE94C75E610D296A = {
+						DevelopmentTeam = BLN2JP24KQ;
+						ProvisioningStyle = Automatic;
+					};
+					6771DCD97B0B71131F75F634 = {
+						DevelopmentTeam = BLN2JP24KQ;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = "[\"com.apple.Push\": [\"enabled\": 1], \"com.apple.iCloud\": [\"enabled\": 1], \"com.apple.BackgroundModes\": [\"enabled\": 1]]";
+					};
+				};
+			};
+			buildConfigurationList = CF92FC0499CA1E52494C4AC2 /* Build configuration list for PBXProject "SecretSanta" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 2938B76ADE9D33B7B83119FB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B6E77B565A4C4562A05F10A9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6771DCD97B0B71131F75F634 /* SecretSanta */,
+				07D609A5BE94C75E610D296A /* SecretSantaTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6DF56EF8B059D5AD57EAC85D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54338F2D40CDE2DB74B13879 /* Assets.xcassets in Resources */,
+				EB26295AB8380B4EC0D65181 /* Localizable.strings in Resources */,
+				CF559479E0B98B3FCE71D63D /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		472EF70B07A19056BC2DDF6F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2B70ECEB135C5F55F4E1FF8 /* CloudSync.swift in Sources */,
+				17C427FB06633A51B4FB6601 /* DrawEngine.swift in Sources */,
+				322954462E4715725650FC49 /* GroupActions.swift in Sources */,
+				935077DF35C2D4938927CCE3 /* GroupView.swift in Sources */,
+				7133EF28755C0D26EA0BDC2B /* HomeView.swift in Sources */,
+				26C95826357A1EAEE3AA9805 /* InviteView.swift in Sources */,
+				E9AC12D27FD24C982302A3B5 /* JoinCodes.swift in Sources */,
+				C827C81279ED77BC982E8A99 /* MatchCrypto.swift in Sources */,
+				26E45F64CF379749C17DA21C /* Models.swift in Sources */,
+				EE71F458C95009786192900C /* Notices.swift in Sources */,
+				B98E760AA93D57B2D973A83D /* OrganizerView.swift in Sources */,
+				B28FB3765A096EB0A9031FD8 /* RecordMapping.swift in Sources */,
+				4BDDBDF23CE14A29E4868E42 /* SecretSantaApp.swift in Sources */,
+				84795545E7EBC6DD48410219 /* Theme.swift in Sources */,
+				304E00A5CEBA7F102B0AC515 /* WishListEditor.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		53D4711C9B7B977C319C3527 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F541666AB363AD7790B2CCD /* DrawEngineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F410385A5562ED15C47313BC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6771DCD97B0B71131F75F634 /* SecretSanta */;
+			targetProxy = C8FEC61ACDC6070979A9CAE7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		163E267B12273F6CDD303C93 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				49E28E6B065277FFE8B49233 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1F988A37B1B2B0E58583827E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.our-millionaireideas.SecretSantaTests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Secret Santa.app/Secret Santa";
+			};
+			name = Debug;
+		};
+		4C9D62EF21E948C64540697B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = BLN2JP24KQ;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		61E7CEA9C4BB88C4A24784F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/SecretSanta.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.our-millionaireideas.secretsanta";
+				PRODUCT_NAME = "Secret Santa";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		A0B7C949F5BEE0932269194C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.our-millionaireideas.SecretSantaTests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Secret Santa.app/Secret Santa";
+			};
+			name = Release;
+		};
+		DAF641C9AE2E0348AA2E4061 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = BLN2JP24KQ;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DD27FD1CE829C50AD1A665FB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/SecretSanta.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.our-millionaireideas.secretsanta";
+				PRODUCT_NAME = "Secret Santa";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6EACF09B1B2A0B9A4CA5CA22 /* Build configuration list for PBXNativeTarget "SecretSantaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F988A37B1B2B0E58583827E /* Debug */,
+				A0B7C949F5BEE0932269194C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		951DDAC6EA1039110F2EFAE1 /* Build configuration list for PBXNativeTarget "SecretSanta" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD27FD1CE829C50AD1A665FB /* Debug */,
+				61E7CEA9C4BB88C4A24784F0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CF92FC0499CA1E52494C4AC2 /* Build configuration list for PBXProject "SecretSanta" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DAF641C9AE2E0348AA2E4061 /* Debug */,
+				4C9D62EF21E948C64540697B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A7001A68745E3173127B3245 /* Project object */;
+}
